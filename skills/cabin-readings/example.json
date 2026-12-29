@@ -1,0 +1,17 @@
+{
+  "asOf": "2026-01-03T08:00:00Z",
+  "readings": [
+    {
+      "at": "2026-01-01T10:00:00Z",
+      "source": "Inverter",
+      "metric": "soc",
+      "value": 70
+    },
+    {
+      "at": "2026-01-03T07:00:00Z",
+      "source": "Sensor",
+      "metric": "temperature",
+      "value": -4
+    }
+  ]
+}

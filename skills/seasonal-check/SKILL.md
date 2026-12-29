@@ -1,36 +1,29 @@
 ---
 name: seasonal-check
 version: 0.1.0
-description: Prace zaległe i zaplanowane na 30 dni od wskazanej daty
+description: List overdue tasks and work due in the next 30 days.
 ---
-# seasonal-check
 
-## Wejście
+# Seasonal check
 
-Terminy prac i ostatnie przeglądy domku.
+## Input
 
-## Zadanie
+Provide a reference date and tasks with generic labels, due dates and optional last completion dates.
 
-Ułóż czynności według terminu.
+## Output
 
-## Wynik
+Sort tasks by due date, flag overdue tasks and show missing completion dates. The 30-day window includes the reference date.
 
-Lista prac na najbliższy miesiąc.
+## Local pilot 0.1.0
 
-## Ograniczenia
-
-Tylko przekazane dane. Bez działań zewnętrznych. Oznacz braki i nie uzupełniaj ich domysłami.
-
-## Pilot lokalny 0.1.0
-
-Prace zaległe i zaplanowane na 30 dni od wskazanej daty. Wejściem jest obiekt JSON według przykładu. Wynikiem jest tekst do przeglądu. Brak połączeń z siecią, zapisu i dostępu do urządzeń. Podawaj wyłącznie zanonimizowane dane. Daty w formacie RRRR-MM-DD.
+Use YYYY-MM-DD for dates. The pilot accepts a JSON object and returns text for review. Use synthetic data only. It makes no network requests, writes no files and has no device access.
 
 ```json
 {
   "today": "2026-01-05",
   "tasks": [
     {
-      "name": "Przegląd domku",
+      "name": "Cabin inspection",
       "due": "2026-01-12",
       "last": "2025-12-01"
     }
@@ -38,6 +31,4 @@ Prace zaległe i zaplanowane na 30 dni od wskazanej daty. Wejściem jest obiekt 
 }
 ```
 
-Test z katalogu skilla — `node --test skill.test.mjs`.
-
-Z katalogu repozytorium uruchom przykład poleceniem `node pilot.mjs seasonal-check`. Własne dane przekaż jako ostatni argument, np. `node pilot.mjs seasonal-check dane.json`. Uruchamiaj wyłącznie sprawdzony kod z tej gałęzi.
+Run `node --test skill.test.mjs` in this skill directory. To try the example from the repository root, run `node pilot.mjs seasonal-check`. To test a different synthetic fixture, use `node pilot.mjs seasonal-check example-input.json`. Run only reviewed code.

@@ -1,5 +1,5 @@
 async function run(input){
- function check(ok){if(!ok)throw Error('Sprawdź dane wejściowe według example.json')}
+ function check(ok){if(!ok)throw Error('Check the input against example.json')}
  function str(v){check(typeof v==='string'&&v.trim()&&v.length<=500&&!/[\r\n]/.test(v));return v.trim()}
  function num(v){check(Number.isFinite(v)&&v>=0&&v<=1e12);return v}
  function list(v){check(Array.isArray(v)&&v.length>0&&v.length<=1000);return v}
@@ -11,8 +11,8 @@ async function run(input){
  const start=Date.parse(date(today))
  return lines(list(tasks).map(x=>{
   if(x.last!=null)check(date(x.last)<=today)
-  return {due:date(x.due),name:str(x.name),last:x.last||'brak danych'}
- }).filter(x=>Date.parse(x.due)<start+30*86400000).sort((a,b)=>a.due.localeCompare(b.due)).map(x=>x.due+(x.due<today?' · zaległe':'')+' · '+x.name+' · ostatnio '+x.last))||'Brak terminów w podanym zakresie.'
+  return {due:date(x.due),name:str(x.name),last:x.last||'no data'}
+ }).filter(x=>Date.parse(x.due)<start+30*86400000).sort((a,b)=>a.due.localeCompare(b.due)).map(x=>x.due+(x.due<today?' · overdue':'')+' · '+x.name+' · last completed · '+x.last))||'No tasks due in this period.'
 }
  const out=compute(input)
  check(typeof out==='string'&&out.length>0&&out.length<=60000)

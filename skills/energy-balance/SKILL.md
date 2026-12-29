@@ -1,29 +1,22 @@
 ---
 name: energy-balance
 version: 0.1.0
-description: Bilans produkcji i zużycia w kWh dla tych samych dni, bez szacowania stanu baterii
+description: Compare generation and consumption over the same dates in kWh.
 ---
-# energy-balance
 
-## Wejście
+# Energy balance
 
-Produkcja i zużycie w kWh z tego samego okresu.
+## Input
 
-## Zadanie
+Supply one record per date. Specify kWh and include the generated and used energy when available.
 
-Policz różnicę po sprawdzeniu jednostek.
+## Output
 
-## Wynik
+Sum generation and consumption for days with both readings. Report the difference and list incomplete days. Battery charge remains unknown.
 
-Bilans wraz z lukami pomiarowymi.
+## Local pilot 0.1.0
 
-## Ograniczenia
-
-Tylko przekazane dane. Bez działań zewnętrznych. Oznacz braki i nie uzupełniaj ich domysłami.
-
-## Pilot lokalny 0.1.0
-
-Bilans produkcji i zużycia w kWh dla tych samych dni, bez szacowania stanu baterii. Wejściem jest obiekt JSON według przykładu. Wynikiem jest tekst do przeglądu. Brak połączeń z siecią, zapisu i dostępu do urządzeń. Podawaj wyłącznie zanonimizowane dane. Daty w formacie RRRR-MM-DD.
+Use YYYY-MM-DD for dates. The pilot accepts a JSON object and returns text for review. Use synthetic data only. It makes no network requests, writes no files and has no device access.
 
 ```json
 {
@@ -43,6 +36,4 @@ Bilans produkcji i zużycia w kWh dla tych samych dni, bez szacowania stanu bate
 }
 ```
 
-Test z katalogu skilla — `node --test skill.test.mjs`.
-
-Z katalogu repozytorium uruchom przykład poleceniem `node pilot.mjs energy-balance`. Własne dane przekaż jako ostatni argument, np. `node pilot.mjs energy-balance dane.json`. Uruchamiaj wyłącznie sprawdzony kod z tej gałęzi.
+Run `node --test skill.test.mjs` in this skill directory. To try the example from the repository root, run `node pilot.mjs energy-balance`. To test a different synthetic fixture, use `node pilot.mjs energy-balance example-input.json`. Run only reviewed code.

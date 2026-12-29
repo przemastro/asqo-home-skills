@@ -1,0 +1,33 @@
+{
+  "baseKWh": 0.5,
+  "usableKWh": 5,
+  "socPct": 80,
+  "reservePct": 20,
+  "efficiency": 0.9,
+  "fresh": true,
+  "solarNetKWh": 0.5,
+  "variants": [
+    {
+      "name": "800 W",
+      "loads": [
+        {
+          "watts": 800,
+          "hours": 3
+        }
+      ]
+    },
+    {
+      "name": "2 × 500 W",
+      "loads": [
+        {
+          "watts": 500,
+          "hours": 3
+        },
+        {
+          "watts": 500,
+          "hours": 3
+        }
+      ]
+    }
+  ]
+}

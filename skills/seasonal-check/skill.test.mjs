@@ -10,9 +10,9 @@ test('seasonal-check · example and contract',async()=>{
  assert.equal(manifest.id,'seasonal-check')
  assert.deepEqual(manifest.capabilities,[])
  const out=await execute(sample)
- assert.ok(out.includes("Przegląd domku"),out)
+ assert.ok(out.includes("Cabin inspection"),out)
  assert.equal(await execute(sample),out)
 })
 test('seasonal-check · missing or inconsistent data',async()=>{
- for(const bad of [null,{},[],{"today":"2026-02-31","tasks":[{"name":"Przegląd domku","due":"2026-01-12","last":"2025-12-01"}]}])await assert.rejects(execute(bad))
+ for(const bad of [null,{},[],{"today":"2026-02-31","tasks":[{"name":"Cabin inspection","due":"2026-01-12","last":"2025-12-01"}]}])await assert.rejects(execute(bad))
 })
