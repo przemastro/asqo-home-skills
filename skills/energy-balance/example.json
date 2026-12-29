@@ -1,0 +1,15 @@
+{
+  "days": [
+    {
+      "date": "2026-01-05",
+      "unit": "kWh",
+      "generated": 3.5,
+      "used": 4
+    },
+    {
+      "date": "2026-01-12",
+      "unit": "kWh",
+      "used": 3
+    }
+  ]
+}
