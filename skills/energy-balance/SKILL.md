@@ -1,17 +1,17 @@
 # energy-balance
 
-## Wejście
+## Input
 
-Produkcja i zużycie w kWh z tego samego okresu.
+Energy generation and consumption in kWh for the same period.
 
-## Zadanie
+## Task
 
-Policz różnicę po sprawdzeniu jednostek.
+Check the units, then subtract consumption from generation.
 
-## Wynik
+## Output
 
-Bilans wraz z lukami pomiarowymi.
+Report the energy balance and any gaps in the readings.
 
-## Ograniczenia
+## Constraints
 
-Tylko przekazane dane. Bez działań zewnętrznych. Oznacz braki i nie uzupełniaj ich domysłami.
+Use only the supplied data. Take no external actions. Flag missing information and do not fill gaps with guesses.

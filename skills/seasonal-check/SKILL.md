@@ -1,17 +1,17 @@
 # seasonal-check
 
-## Wejście
+## Input
 
-Terminy prac i ostatnie przeglądy domku.
+Maintenance deadlines and a record of recent cabin inspections.
 
-## Zadanie
+## Task
 
-Ułóż czynności według terminu.
+Sort tasks by due date.
 
-## Wynik
+## Output
 
-Lista prac na najbliższy miesiąc.
+List the tasks due in the coming month.
 
-## Ograniczenia
+## Constraints
 
-Tylko przekazane dane. Bez działań zewnętrznych. Oznacz braki i nie uzupełniaj ich domysłami.
+Use only the supplied data. Take no external actions. Flag missing information and do not fill gaps with guesses.
