@@ -1,0 +1,11 @@
+catalog_version: 1
+repository: przemastro/asqo-home-skills
+skills:
+  - id: energy-balance
+    version: 0.1.0
+    maturity: DRAFT
+    path: skills/energy-balance/SKILL.md
+  - id: seasonal-check
+    version: 0.1.0
+    maturity: DRAFT
+    path: skills/seasonal-check/SKILL.md
