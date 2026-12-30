@@ -1,0 +1,17 @@
+{
+  "date": "2026-01-03",
+  "weather": {
+    "source": "Demo",
+    "date": "2026-01-03",
+    "summary": "Snow expected"
+  },
+  "tasks": [
+    {
+      "name": "Inspection",
+      "due": "2026-01-02",
+      "tools": [
+        "flashlight"
+      ]
+    }
+  ]
+}
